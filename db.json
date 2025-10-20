@@ -1,9 +1,23 @@
 {
- "users": [
- { "id": 1, "email": "admin@example.com", "password": "123456",
-"name": "Admin" }
- ],
- "privateData": [
- { "id": 1, "ownerId": 1, "secret": "Solo usuarios logueados ven esto" }
- ]
+  "users": [
+    {
+      "id": "1",
+      "email": "admin@example.com",
+      "password": "123456",
+      "name": "Admin"
+    },
+    {
+      "id": "45fc",
+      "name": "Eduardo",
+      "email": "serranotrenado.e@gmail.com",
+      "password": "Hola123"
+    }
+  ],
+  "privateData": [
+    {
+      "id": "1",
+      "ownerId": 1,
+      "secret": "Solo usuarios logueados ven esto"
+    }
+  ]
 }
